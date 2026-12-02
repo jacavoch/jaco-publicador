@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Jaco Publicador - Conexion</title>
+<style>body{font-family:system-ui,sans-serif;max-width:680px;margin:3rem auto;padding:0 1.25rem;line-height:1.6}code{word-break:break-all;background:#eee;padding:.5rem;display:block}</style></head>
+<body><h1>Jaco Publicador</h1><p id="m">Procesando...</p><code id="c"></code>
+<script>
+const p=new URLSearchParams(location.search);
+if(p.get('code')){document.getElementById('m').textContent='Cuenta conectada. Copia este codigo en Jaco Publicador:';document.getElementById('c').textContent=p.get('code');}
+else{document.getElementById('m').textContent='No se recibio codigo: '+(p.get('error_description')||p.get('error')||'');}
+</script></body></html>
